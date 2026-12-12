@@ -1,0 +1,6 @@
+data/
+*.arm
+__pycache__/
+analysis/downloads/
+frequency_outputs/
+.venv/
